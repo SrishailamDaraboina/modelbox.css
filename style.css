@@ -1,0 +1,38 @@
+.container{
+   /* border: 2px solid red;*/
+    height: 700px;
+    margin: 50px;
+    padding-left: 50px;
+
+
+}
+.container1{
+    width: 300px;
+   /* border: 1px solid green;*/
+    display: inline-block;
+    
+}
+.container2{
+    width: 300px;
+    /* border: 1px solid green;*/
+    display: inline-block;
+  
+
+}
+.container3{
+    width: 300px;
+  /* border: 1px solid green;*/
+    display: inline-block;
+      
+
+}
+.container4{
+    width: 300px;
+    /* border: 1px solid green;*/
+    display: inline-block;
+      
+}
+
+img{
+    width: 100%;
+}
